@@ -34,14 +34,6 @@ API Base URL (subject to change): http://52.23.181.75:5001/
   * Status Code : 200 OK
   * Response Body: `{"message": "User logged out"}`
 
-### LOGOUT ROUTE
-* Route to log a user out
-* URL: '/api/auth/logout'
-* HTTP Method: GET
-* Response:
-  * Status Code : 200 OK
-  * Response Body: `{"message": "User logged out"}`
-
 ### LOGIN ROUTE
 * Route to log a user in
 * URL: '/api/auth/login'
