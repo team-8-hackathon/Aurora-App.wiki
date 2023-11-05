@@ -1,1 +1,1 @@
-![db-schema](https://github.com/team-8-hackathon/hackathon/assets/127138354/544ef4e4-e023-492c-a720-e911105fd494)
+![db-schema](https://github.com/team-8-hackathon/hackathon/assets/127138354/608c59a4-4ada-4d1f-af53-1ec79cc36ed2)
